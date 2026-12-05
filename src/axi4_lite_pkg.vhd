@@ -237,7 +237,7 @@ package axi4_lite_pkg is
     rready   : std_logic;
     rdata    : std_logic_vector;
     rresp    : std_logic_vector(1 downto 0);
-  end record axi4_lite_t;
+  end record axi4_lite_io_t;
 
 end package;
 
