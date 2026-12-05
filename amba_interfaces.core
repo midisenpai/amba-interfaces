@@ -1,5 +1,5 @@
 CAPI=2:
-name: midisenpai:comm:amba-interfaces:0.2.0
+name: midisenpai:comm:amba-interfaces:0.2.1
 description: A set of AMBA interface definitions
 
 filesets:
