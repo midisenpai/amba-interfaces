@@ -34,7 +34,7 @@ package axi4_pkg is
     awlen   : std_logic_vector(BURST_LENGTH_C-1 downto 0);  -- burst length in beats
     awsize  : std_logic_vector(2 downto 0);  -- data size per beat
     awburst : std_logic_vector(1 downto 0);  -- burst type
-    awlock  : std_logic_vector(1 downto 0);
+    awlock  : std_logic_vector(0 downto 0);
     awcache : std_logic_vector(3 downto 0);
     awprot  : std_logic_vector(2 downto 0);
 
@@ -60,7 +60,7 @@ package axi4_pkg is
     awlen   : std_logic_vector(BURST_LENGTH_C-1 downto 0);  -- burst length in beats
     awsize  : std_logic_vector(2 downto 0);  -- data size per beat
     awburst : std_logic_vector(1 downto 0);  -- burst type
-    awlock  : std_logic_vector(1 downto 0);
+    awlock  : std_logic_vector(0 downto 0);
     awcache : std_logic_vector(3 downto 0);
     awprot  : std_logic_vector(2 downto 0);
     awvalid : std_logic;
@@ -146,7 +146,7 @@ package axi4_pkg is
     arlen   : std_logic_vector(BURST_LENGTH_C-1 downto 0);  -- burst length in beats
     arsize  : std_logic_vector(2 downto 0);  -- data size per beat
     arburst : std_logic_vector(1 downto 0);  -- burst type
-    arlock  : std_logic_vector(1 downto 0);
+    arlock  : std_logic_vector(0 downto 0);
     arcache : std_logic_vector(3 downto 0);
     arprot  : std_logic_vector(2 downto 0);
 
@@ -172,7 +172,7 @@ package axi4_pkg is
     arlen   : std_logic_vector(BURST_LENGTH_C-1 downto 0);  -- burst length in beats
     arsize  : std_logic_vector(2 downto 0);  -- data size per beat
     arburst : std_logic_vector(1 downto 0);  -- burst type
-    arlock  : std_logic_vector(1 downto 0);
+    arlock  : std_logic_vector(0 downto 0);
     arcache : std_logic_vector(3 downto 0);
     arprot  : std_logic_vector(2 downto 0);
 
@@ -290,7 +290,7 @@ package axi4_pkg is
     arlen   : std_logic_vector(BURST_LENGTH_C-1 downto 0);  -- burst length in beats
     arsize  : std_logic_vector(2 downto 0);  -- data size per beat
     arburst : std_logic_vector(1 downto 0);  -- burst type
-    arlock  : std_logic_vector(1 downto 0);
+    arlock  : std_logic_vector(0 downto 0);
     arcache : std_logic_vector(3 downto 0);
     arprot  : std_logic_vector(2 downto 0);
 
@@ -318,7 +318,7 @@ package axi4_pkg is
     awlen   : std_logic_vector(BURST_LENGTH_C-1 downto 0);  -- burst length in beats
     awsize  : std_logic_vector(2 downto 0);  -- data size per beat
     awburst : std_logic_vector(1 downto 0);  -- burst type
-    awlock  : std_logic_vector(1 downto 0);
+    awlock  : std_logic_vector(0 downto 0);
     awcache : std_logic_vector(3 downto 0);
     awprot  : std_logic_vector(2 downto 0);
     awvalid : std_logic;
@@ -351,7 +351,7 @@ package axi4_pkg is
     arlen   : std_logic_vector(BURST_LENGTH_C-1 downto 0);  -- burst length in beats
     arsize  : std_logic_vector(2 downto 0);  -- data size per beat
     arburst : std_logic_vector(1 downto 0);  -- burst type
-    arlock  : std_logic_vector(1 downto 0);
+    arlock  : std_logic_vector(0 downto 0);
     arcache : std_logic_vector(3 downto 0);
     arprot  : std_logic_vector(2 downto 0);
 
@@ -377,7 +377,7 @@ package axi4_pkg is
     awlen   : std_logic_vector(BURST_LENGTH_C-1 downto 0);  -- burst length in beats
     awsize  : std_logic_vector(2 downto 0);  -- data size per beat
     awburst : std_logic_vector(1 downto 0);  -- burst type
-    awlock  : std_logic_vector(1 downto 0);
+    awlock  : std_logic_vector(0 downto 0);
     awcache : std_logic_vector(3 downto 0);
     awprot  : std_logic_vector(2 downto 0);
     awvalid : std_logic;
